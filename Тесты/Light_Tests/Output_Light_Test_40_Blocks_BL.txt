@@ -44,5 +44,5 @@ Placement:
 Quality metrics:
    total area = 428x513
    total HPWL = 14801
-   consumed memory = 86424 KiB
-   decoding time = 0.0331256s
+   consumed memory = 84764 KiB
+   decoding time = 0.0364066s
