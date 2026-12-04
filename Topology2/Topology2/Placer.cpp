@@ -116,7 +116,7 @@ static double scoreHPWL(const PlacementContext& ctx, const QVector<int>& x, cons
  *          chipHeight - высота кристалла
  *  @return true, если упаковка помещается в кристалл
  ***********************************************************************************/
-bool applyRowSnapFast(PlacementResult& result, int lineHeight,
+bool applyRow(PlacementResult& result, int lineHeight,
 	int channelSize, int chipWidth, int chipHeight) {
 	if (lineHeight <= 0) return true;
 	if (result.blocks.isEmpty()) return true;
@@ -147,16 +147,18 @@ bool applyRowSnapFast(PlacementResult& result, int lineHeight,
 					moved = false;
 					for (auto it = occ.begin(); it != occ.end(); ++it) {
 						int ox1 = it->first, ox2 = it->second;
+						// Если блок пересекается по X с уже занятым интервалом
 						if (curX < ox2 && ox1 < curX + w) {
-							curX = ox2;
+							curX = ox2 + channelSize; // <--- ДОБАВЛЕН ОТСТУП
 							moved = true;
 							break;
 						}
 					}
 				}
-				x = curX;   
+				x = curX;
 			}
 
+			// Если блок не влезает по ширине в кристалл
 			if (x + w > chipWidth) {
 				outX = 0;
 				outY = (row + rowsNeeded) * step;
@@ -166,6 +168,7 @@ bool applyRowSnapFast(PlacementResult& result, int lineHeight,
 			outX = x;
 			outY = row * step;
 
+			// Занимаем интервал с учётом отступа
 			for (int r = row; r < row + rowsNeeded; ++r) {
 				rowOccupancy[r][x] = x + w;
 			}
@@ -179,7 +182,7 @@ bool applyRowSnapFast(PlacementResult& result, int lineHeight,
 		int outX, outY;
 		while (!tryPlace(row, p.x, p.width, p.height, outX, outY)) {
 			row = (outY / step);
-			p.x = 0;  
+			p.x = 0;
 		}
 		p.x = outX;
 		p.y = outY;
@@ -202,6 +205,70 @@ bool applyRowSnapFast(PlacementResult& result, int lineHeight,
 	result.area = 1LL * result.totalWidth * result.totalHeight;
 
 	return (result.maxX <= chipWidth && result.maxY <= chipHeight);
+}
+
+/************************************************************************************
+ *  @brief  Функция «раздвижки» блоков на одной строке: добавляет зазор channelSize
+ *          между блоками, если они стоят вплотную.
+ *  @param  result      - результат размещения (изменяется на месте)
+ *          channelSize - ширина канала
+ *          lineHeight  - высота строки
+ ***********************************************************************************/
+void spreadBlocksByChannel(PlacementResult& result, int channelSize, int lineHeight) {
+	if (channelSize <= 0) return;
+	if (result.blocks.isEmpty()) return;
+
+	const int n = result.blocks.size();
+
+	// Группируем блоки по строкам (y)
+	std::map<int, QVector<int>> rows;
+	for (int i = 0; i < n; ++i) {
+		rows[result.blocks[i].y].push_back(i);
+	}
+
+	// Для каждой строки: сортируем по x и раздвигаем
+	for (auto it = rows.begin(); it != rows.end(); ++it) {
+		QVector<int>& indices = it->second;
+
+		// Сортируем по исходному x
+		std::sort(indices.begin(), indices.end(), [&](int a, int b) {
+			return result.blocks[a].x < result.blocks[b].x;
+			});
+
+		// Раздвигаем: сдвигаем вправо, если зазор < channelSize
+		for (int k = 1; k < indices.size(); ++k) {
+			int prevIdx = indices[k - 1];
+			int curIdx = indices[k];
+
+			auto& prev = result.blocks[prevIdx];
+			auto& cur = result.blocks[curIdx];
+
+			int prevRight = prev.x + prev.width;
+			int gap = cur.x - prevRight;
+
+			if (gap < channelSize) {
+				// Сдвигаем текущий блок вправо, чтобы зазор стал channelSize
+				cur.x = prevRight + channelSize;
+			}
+		}
+	}
+
+	// Пересчёт габаритов
+	int minX = INT_MAX, minY = INT_MAX;
+	int maxX = INT_MIN, maxY = INT_MIN;
+	for (const auto& p : result.blocks) {
+		minX = std::min(minX, p.x);
+		minY = std::min(minY, p.y);
+		maxX = std::max(maxX, p.x + p.width);
+		maxY = std::max(maxY, p.y + p.height);
+	}
+	result.minX = minX;
+	result.minY = minY;
+	result.maxX = maxX;
+	result.maxY = maxY;
+	result.totalWidth = maxX - minX;
+	result.totalHeight = maxY - minY;
+	result.area = 1LL * result.totalWidth * result.totalHeight;
 }
 
 PlacementImprovements improve(const PlacementContext& ctx, QVector<int>& w, QVector<int>& h,
@@ -300,10 +367,10 @@ PlacementResult place(const FileData& data) {
 
 			for (int i = 0; i < n; ++i) {
 				if (!blocks[i].rotationAllowed) continue;
+				if (blocks[i].width > data.designData.lineSize) continue;
 
 				std::swap(w[i], h[i]);
 				PlacementImprovements candidate = improve(ctx, w, h, useBTree, tree, chipW, chipH, data, rotate);
-
 
 				bool accept = false;
 
@@ -394,8 +461,11 @@ PlacementResult place(const FileData& data) {
 
 	if (data.decoderParamsData.useTracing == true 
 		&& data.designData.lineSize > 0 && data.designData.channelSize > 0) {   
-		applyRowSnapFast(result, data.designData.lineSize, data.designData.channelSize,
+		applyRow(result, data.designData.lineSize, data.designData.channelSize,
 			data.designData.chipWidth, data.designData.chipHeight);
+
+		spreadBlocksByChannel(result, data.designData.channelSize,
+			data.designData.lineSize);
 	}
 
 	return result;

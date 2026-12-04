@@ -1,62 +1,86 @@
-/************************************************************************************
- *  @file   ViewPlacement.hpp
- *  @brief  Файл содержит необходимые данные, для отбражения размещенных блоков,
- *			по информации прочитанной из файла входных данных
- ************************************************************************************/
 #pragma once
 
 #include "Placer.hpp"
+#include "Logger.hpp"
 
 #include <QWidget>
 #include <QWheelEvent>
-#include <QGraphicsView>
+#include <QSet>
 
 class ViewPlacement : public QWidget {
-	Q_OBJECT
+    Q_OBJECT
 public:
-	explicit ViewPlacement(QWidget* parent = nullptr);
+    explicit ViewPlacement(QWidget* parent = nullptr);
 
-	void setPlacement(const PlacementResult& result, const DesignData& design, const QVector<NetsData>& nets, const DecoderParams& params);
-
-	void clear();
+    void setPlacement(const PlacementResult& result, const DesignData& design,
+        const QVector<NetsData>& nets, const DecoderParams& params);
+    void clear();
 
 protected:
-	void paintEvent(QPaintEvent* e) override;
-	void wheelEvent(QWheelEvent* e) override;
-	void mousePressEvent(QMouseEvent* e) override;
-	void mouseMoveEvent(QMouseEvent* e) override;
-	void mouseReleaseEvent(QMouseEvent* e) override;
+    void paintEvent(QPaintEvent* e) override;
+    void wheelEvent(QWheelEvent* e) override;
+    void mousePressEvent(QMouseEvent* e) override;
+    void mouseMoveEvent(QMouseEvent* e) override;
+    void mouseReleaseEvent(QMouseEvent* e) override;
 
 private:
-	PlacementResult		placement;
-	DesignData			designView;
-	DecoderParams	    paramsData;
-	QVector<NetsData>	netsView;
-	bool				hasData		= false;
+    struct TraceSegment {
+        QPoint start;
+        QPoint end;
+        QString netId;
+    };
 
-	bool				showNets	= true;
-	QHash<QString, int> idToIndex;
+    QVector<TraceSegment> traces;
+    QSet<QString> routedNets;
 
-	double				scale		= 1.0;
-	QPointF				offset;
-	QRectF				viewport;
+    bool isRoutingMode = false;
+    QString routingNetId;
+    QPoint lastPoint;
+    QPoint currentMouseWorldPos;
 
-	bool dragging = false;
-	QPoint lastPos;
+    PlacementResult placement;
+    DesignData designView;
+    DecoderParams paramsData;
+    QVector<NetsData> netsView;
+    bool hasData = false;
 
-	QString selectedBlockId;
-	QSet<QString> connectedBlockIds;
+    bool showNets = true;
+    QHash<QString, int> idToIndex;
 
-	QPointF worldToScreen(double x, double y) const;
-	void fitToView();
+    double scale = 1.0;
+    QPointF offset;
+    QRectF viewport;
 
-	int blockAt(const QPoint& screenPos) const;
-	void updateConnectedBlocks();
-	QColor blockColor(const QString& id, bool rotated) const;
-	QColor netColor(const NetsData& net) const;
-	bool isNetSelected(const NetsData& net) const;
+    bool dragging = false;
+    QPoint lastPos;
+
+    QString selectedBlockId;
+    QSet<QString> connectedBlockIds;
+
+    QPointF worldToScreen(double x, double y) const;
+    void fitToView();
+
+    QPoint snapToGrid(const QPoint& worldPos) const;
+
+    int blockAt(const QPoint& screenPos) const;
+    int traceAt(const QPoint& screenPos) const;
+    int portAt(const QPoint& screenPos) const; // Поиск порта под курсором
+
+    void updateConnectedBlocks();
+
+    bool isPointBlocked(const QPoint& p, const QVector<QString>& ignoreBlocks) const;
+
+    QColor blockColor(const QString& id, bool rotated) const;
+    QColor netColor(const NetsData& net) const;
+    bool isNetSelected(const NetsData& net) const;
+
+    // Проверка препятствий (теперь проверяет и трассы, и блоки)
+    bool isSegmentBlocked(const QPoint& p1, const QPoint& p2, const QVector<QString>& ignoreBlocks) const;
+    void finishRouting();
+    void cancelRouting();
 
 public slots:
-	void setShowNets(bool on); 
-	void clearSelection();
+    void startRouting();
+    void setShowNets(bool on);
+    void clearSelection();
 };

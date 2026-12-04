@@ -1,28 +1,28 @@
 
 Placement:
-   B1 at (56, 140) size 65x74 rotate yes
-   B2 at (56, 0) size 44x35 rotate no
-   B3 at (56, 103) size 50x37 rotate no
-   B4 at (315, 114) size 64x61 rotate no
-   B5 at (110, 62) size 58x43 rotate no
-   B6 at (387, 175) size 50x78 rotate no
-   B7 at (100, 261) size 57x52 rotate yes
-   B8 at (158, 140) size 38x61 rotate no
-   B9 at (121, 215) size 48x46 rotate yes
-   B10 at (315, 212) size 48x76 rotate no
-   B11 at (56, 62) size 54x41 rotate no
-   B12 at (168, 0) size 49x54 rotate no
+   B1 at (56, 240) size 65x74 rotate yes
+   B2 at (76, 0) size 44x35 rotate no
+   B3 at (208, 120) size 50x37 rotate no
+   B4 at (366, 120) size 64x61 rotate no
+   B5 at (130, 120) size 58x43 rotate no
+   B6 at (507, 240) size 50x78 rotate no
+   B7 at (100, 360) size 57x52 rotate yes
+   B8 at (198, 240) size 38x61 rotate no
+   B9 at (709, 240) size 48x46 rotate yes
+   B10 at (577, 240) size 48x76 rotate no
+   B11 at (56, 120) size 54x41 rotate no
+   B12 at (211, 0) size 49x54 rotate no
    B13 at (0, 0) size 56x73 rotate no
-   B14 at (315, 54) size 31x60 rotate no
-   B15 at (100, 0) size 51x62 rotate no
-   B16 at (121, 140) size 37x44 rotate yes
-   B17 at (196, 140) size 61x64 rotate yes
-   B18 at (56, 214) size 44x66 rotate no
-   B19 at (257, 140) size 58x75 rotate no
-   B20 at (315, 175) size 72x37 rotate no
+   B14 at (315, 120) size 31x60 rotate no
+   B15 at (140, 0) size 51x62 rotate no
+   B16 at (141, 240) size 37x44 rotate yes
+   B17 at (256, 240) size 61x64 rotate yes
+   B18 at (645, 240) size 44x66 rotate no
+   B19 at (337, 240) size 58x75 rotate no
+   B20 at (415, 240) size 72x37 rotate no
 
 Quality metrics:
-   total area = 437x313
-   total HPWL = 22869
-   consumed memory = 84932 KiB
-   decoding time = 0.0043749s
+   total area = 757x412
+   total HPWL = 2925.5
+   consumed memory = 84624 KiB
+   decoding time = 0.0038105s

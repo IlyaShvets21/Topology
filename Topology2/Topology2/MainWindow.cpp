@@ -20,6 +20,7 @@ MainWindow::MainWindow(QWidget* parent) : QMainWindow(parent) {
 	browseButton	= new QPushButton(tr("Browse"), central);
 	viewButton		= new QPushButton(tr("View"), central);
 	bTreeButton		= new QPushButton(tr("B-Tree"), central);
+    routeButton		= new QPushButton(tr("Route"), central);
 
 	QCheckBox* showNetsCheck = new QCheckBox(tr("Show nets"), central);
 	showNetsCheck->setChecked(true);
@@ -34,6 +35,7 @@ MainWindow::MainWindow(QWidget* parent) : QMainWindow(parent) {
 	buttonLayout->addWidget(browseButton);
 	buttonLayout->addWidget(viewButton);
 	buttonLayout->addWidget(bTreeButton);
+	buttonLayout->addWidget(routeButton);
 	buttonLayout->addSpacing(20);
 	buttonLayout->addWidget(showNetsCheck);
 	buttonLayout->addStretch();
@@ -83,6 +85,7 @@ MainWindow::MainWindow(QWidget* parent) : QMainWindow(parent) {
 	connect(browseButton, &QPushButton::clicked, this, &MainWindow::onBrowseClicked);
 	connect(viewButton, &QPushButton::clicked, this, &MainWindow::onViewClicked);
 	connect(bTreeButton, &QPushButton::clicked, this, &MainWindow::onShowBTree);
+	connect(routeButton, &QPushButton::clicked, viewer, &ViewPlacement::startRouting);
 
 	connect(&Logger::instance(), &Logger::messageLogged, this,
 		&MainWindow::appendLog, Qt::QueuedConnection);

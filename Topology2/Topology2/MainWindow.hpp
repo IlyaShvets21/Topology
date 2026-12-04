@@ -36,7 +36,8 @@ private:
 	QPushButton		*clearButton	= nullptr,
 					*browseButton	= nullptr,
 					*bTreeButton	= nullptr,
-					*viewButton 	= nullptr;
+					*viewButton 	= nullptr,
+					*routeButton	= nullptr;
 	QPlainTextEdit  *logView		= nullptr;
 	QLabel			*statusLabel	= nullptr,
 					*fileLabel		= nullptr;

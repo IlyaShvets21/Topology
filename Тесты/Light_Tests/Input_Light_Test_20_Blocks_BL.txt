@@ -1,10 +1,11 @@
 {
   "design": {
-    "chip_width": 486,
-    "chip_height": 486,
+    "chip_width": 800,
+    "chip_height": 800,
     "grid_size": 10,
     "rotation_allowed": true,
     "line_size": 100
+    "channel_size" : 20
   },
   "blocks": [
     {
@@ -141,11 +142,11 @@
   "nets": [
     {
       "net_id": "N1",
-      "block_ids": ["B9", "B16", "B11", "B4", "B18"]
+      "block_ids": ["B9", "B16", "B11"]
     },
     {
       "net_id": "N2",
-      "block_ids": ["B18", "B11", "B8", "B4", "B5", "B7", "B16", "B15", "B12"]
+      "block_ids": ["B18", "B11", "B8"]
     },
     {
       "net_id": "N3",
@@ -157,17 +158,17 @@
     },
     {
       "net_id": "N5",
-      "block_ids": ["B15", "B1", "B3", "B13", "B5", "B12", "B17", "B6", "B10", "B7"]
+      "block_ids": ["B15", "B1"]
     },
     {
       "net_id": "N6",
-      "block_ids": ["B11", "B13", "B10", "B4"]
+      "block_ids": ["B11", "B13", "B10"]
     }
   ],
   "decoder_params": {
     "use_b_tree": false,
+    "use_tracing": true
     "allow_rotation_during_decode": true,
-    "placement_strategy": "bottom_left",
-    "use_rows": true
+    "placement_strategy": "bottom_left"
   }
 }
