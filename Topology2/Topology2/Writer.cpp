@@ -23,10 +23,6 @@ bool write(const QString& filename, const PlacementResult& result, const FileDat
 		return false;
 	}
 
-	/*if (GetProcessMemoryInfo(GetCurrentProcess(), &pmc, sizeof(pmc))) {
-		out
-	}*/
-
 	QTextStream out(&file);
 
 	out << "\nPlacement:\n";
@@ -47,12 +43,6 @@ bool write(const QString& filename, const PlacementResult& result, const FileDat
 		out << "   consumed memory = unknown\n";
 	}
 	out << "   decoding time = " << elasped.count() << "s\n";
-
-	Logger::instance().log("Placement:");
-	for (const auto& b : result.blocks) {
-		Logger::instance().log(QString("   %1 at (%2, %3), size: %4x%5, rotate: %6")
-			.arg(b.id).arg(b.x).arg(b.y).arg(b.width).arg(b.height).arg(b.rotate ? "yes" : "no"));
-	}
 
 	Logger::instance().log("Quality metrics:");
 	Logger::instance().log(QString("   total area = %1x%2").arg(result.totalWidth).arg(result.totalHeight));

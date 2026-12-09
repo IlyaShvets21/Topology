@@ -14,38 +14,38 @@ public:
     /************************************************************************************
     *  @brief  Функции проверки завершенности групп
     ***********************************************************************************/
-    static bool isComplete(const DesignData& d, QString& error);
-    static bool isComplete(const BlockData& b, QString& error);
-    static bool isComplete(const NetsData& n, QString& error);
+    static bool isComplete(const DesignData& d, QStringList& error);
+    static bool isComplete(const BlockData& b, QStringList& error);
+    static bool isComplete(const NetsData& n, QStringList& error);
 
     /************************************************************************************
     *  @brief  Функция проверки уникальности имен блоков
     ***********************************************************************************/
-    static bool checkUniqueBlockIds(const QVector<BlockData>& blocks, QString& error);
+    static bool checkUniqueBlockIds(const QVector<BlockData>& blocks, QStringList& error);
 
     /************************************************************************************
     *  @brief  Функция проверки согласованности парной последовательности
     ***********************************************************************************/
-    static bool checkSequencePair(const FileData& data, QString& error);
+    static bool checkSequencePair(const FileData& data, QStringList& error);
 
     /************************************************************************************
     *  @brief  Функция проверки корректности параметров размещения
     ***********************************************************************************/
-    static bool checkDecoderParams(const DecoderParams& p, QString& error);
+    static bool checkDecoderParams(const DecoderParams& p, QStringList& error);
 
     /************************************************************************************
     *  @brief  Функция проверки корректности размешения ячеек в строке
     ***********************************************************************************/
     static bool checkRowsMode(const DecoderParams& p, const DesignData& d, 
-        const QVector<BlockData>& blocks, QString& error);
+        const QVector<BlockData>& blocks, QStringList& error);
 
     /************************************************************************************
     *  @brief  Функция проверки корректности булевых значений
     ***********************************************************************************/
-    static bool parseBool(const QString& value, bool& out, QString& error, const QString& fieldName = "value");
+    static bool parseBool(const QString& value, bool& out, QStringList& error, const QString& fieldName = "value");
 
     /************************************************************************************
     *  @brief  Функция комплексной проверки
     ***********************************************************************************/
-    static bool validateAll(const FileData& data, QString& error);
+    static bool validateAll(const FileData& data, QStringList& error);
 };

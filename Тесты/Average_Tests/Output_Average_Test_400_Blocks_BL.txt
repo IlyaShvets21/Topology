@@ -1,407 +1,408 @@
 
 Placement:
-   B1 at (2316, 4803) size 352x288
-   B2 at (6571, 1285) size 66x133
-   B3 at (5163, 3189) size 182x85
-   B4 at (4794, 4808) size 284x260
-   B5 at (129, 422) size 236x130
-   B6 at (3165, 1492) size 381x179
-   B7 at (2668, 4857) size 195x227
-   B8 at (1690, 6703) size 255x90
-   B9 at (5088, 5068) size 150x164
-   B10 at (1926, 1429) size 165x366
-   B11 at (3281, 5400) size 208x115
-   B12 at (2677, 61) size 207x172
-   B13 at (5265, 4238) size 220x345
-   B14 at (5383, 2126) size 42x254
-   B15 at (5078, 4128) size 186x267
-   B16 at (3048, 5515) size 134x85
-   B17 at (4056, 3458) size 255x278
-   B18 at (2585, 4300) size 297x137
-   B19 at (3893, 6009) size 237x362
-   B20 at (884, 0) size 337x86
-   B21 at (3868, 1558) size 58x204
-   B22 at (1230, 3609) size 219x144
-   B23 at (1868, 4492) size 385x311
-   B24 at (1249, 364) size 139x56
-   B25 at (4529, 3069) size 62x389
-   B26 at (211, 1615) size 79x348
-   B27 at (2174, 4068) size 58x75
-   B28 at (1726, 4115) size 282x181
-   B29 at (2222, 2957) size 273x197
-   B30 at (3182, 2622) size 38x296
-   B31 at (3698, 1068) size 226x177
-   B32 at (580, 2831) size 294x200
-   B33 at (3546, 887) size 342x108
-   B34 at (3163, 2918) size 168x275
-   B35 at (1039, 574) size 233x348
-   B36 at (4608, 2465) size 40x397
-   B37 at (3807, 4000) size 249x299
-   B38 at (1651, 1343) size 275x340
-   B39 at (3386, 7053) size 92x109
-   B40 at (3723, 2379) size 145x154
-   B41 at (1501, 1149) size 109x126
-   B42 at (2871, 2614) size 311x51
-   B43 at (480, 1245) size 37x370
-   B44 at (2320, 5112) size 65x123
-   B45 at (3243, 6523) size 143x71
-   B46 at (5265, 3980) size 94x258
-   B47 at (2519, 5400) size 42x298
-   B48 at (2879, 887) size 285x166
-   B49 at (5359, 3448) size 62x317
-   B50 at (400, 7294) size 61x156
-   B51 at (331, 552) size 149x328
-   B52 at (3618, 4854) size 120x182
-   B53 at (2821, 2918) size 342x207
-   B54 at (1745, 4745) size 123x38
-   B55 at (5067, 2576) size 385x50
-   B56 at (2237, 558) size 148x199
-   B57 at (1753, 5801) size 368x211
-   B58 at (2163, 1090) size 266x253
-   B59 at (2863, 4857) size 173x38
-   B60 at (2590, 0) size 162x61
-   B61 at (6171, 1981) size 181x102
-   B62 at (823, 0) size 61x216
-   B63 at (1113, 216) size 309x97
-   B64 at (4794, 3980) size 369x143
-   B65 at (5011, 5729) size 246x301
-   B66 at (3493, 6154) size 400x369
-   B67 at (4070, 2379) size 398x307
-   B68 at (3164, 887) size 160x168
-   B69 at (4074, 5816) size 150x80
-   B70 at (4390, 1118) size 386x97
-   B71 at (2195, 6572) size 215x131
-   B72 at (2536, 6397) size 325x148
-   B73 at (4066, 1245) size 324x121
-   B74 at (1978, 86) size 169x179
-   B75 at (2493, 1520) size 168x142
-   B76 at (400, 5388) size 46x227
-   B77 at (1868, 4803) size 353x309
-   B78 at (1420, 614) size 248x60
-   B79 at (2071, 4068) size 103x59
-   B80 at (3493, 5936) size 172x93
-   B81 at (5192, 1873) size 191x313
-   B82 at (5108, 5410) size 229x141
-   B83 at (4416, 6674) size 332x281
-   B84 at (3074, 2287) size 297x327
-   B85 at (3233, 3875) size 35x220
-   B86 at (4943, 1809) size 64x350
-   B87 at (544, 2312) size 153x85
-   B88 at (2428, 6878) size 238x86
-   B89 at (1113, 364) size 136x210
-   B90 at (2034, 3007) size 188x204
-   B91 at (4224, 5908) size 192x148
-   B92 at (4273, 4180) size 50x306
-   B93 at (4236, 1762) size 310x196
-   B94 at (1209, 3753) size 123x362
-   B95 at (2495, 3206) size 81x239
-   B96 at (4468, 2703) size 140x55
-   B97 at (4401, 4808) size 52x183
-   B98 at (3074, 1919) size 354x125
-   B99 at (1420, 674) size 227x301
-   B100 at (2585, 3764) size 288x350
-   B101 at (967, 5774) size 344x117
-   B102 at (1422, 216) size 339x148
-   B103 at (1457, 2136) size 187x85
-   B104 at (6352, 1285) size 207x61
-   B105 at (0, 422) size 129x283
-   B106 at (400, 5147) size 382x241
-   B107 at (3074, 2044) size 334x243
-   B108 at (3967, 3458) size 69x309
-   B109 at (2303, 1583) size 190x280
-   B110 at (129, 552) size 202x204
-   B111 at (1753, 5402) size 147x399
-   B112 at (421, 4115) size 312x320
-   B113 at (1610, 6012) size 326x258
-   B114 at (1060, 5081) size 225x63
-   B115 at (2253, 4492) size 169x188
-   B116 at (4111, 5503) size 278x313
-   B117 at (1610, 6270) size 322x302
-   B118 at (5452, 2253) size 32x156
-   B119 at (5725, 947) size 179x316
-   B120 at (3400, 4297) size 316x197
-   B121 at (129, 880) size 37x94
-   B122 at (3331, 3480) size 374x284
-   B123 at (4980, 220) size 125x313
-   B124 at (782, 5375) size 185x379
-   B125 at (4546, 1366) size 393x274
-   B126 at (2184, 3445) size 121x75
-   B127 at (538, 2744) size 42x297
-   B128 at (3324, 887) size 178x181
-   B129 at (3857, 4854) size 304x378
-   B130 at (5337, 5068) size 52x277
-   B131 at (3428, 1671) size 270x260
-   B132 at (3893, 6371) size 161x234
-   B133 at (2431, 1131) size 45x389
-   B134 at (1255, 1683) size 202x399
-   B135 at (2253, 3520) size 269x54
-   B136 at (1311, 6911) size 379x147
-   B137 at (3758, 3267) size 209x208
-   B138 at (980, 5081) size 80x294
-   B139 at (1255, 2312) size 337x170
-   B140 at (544, 1245) size 120x199
-   B141 at (2193, 5323) size 326x238
-   B142 at (544, 793) size 37x395
-   B143 at (2160, 369) size 77x163
-   B144 at (236, 2501) size 185x276
-   B145 at (5383, 1873) size 88x253
-   B146 at (2237, 369) size 353x189
-   B147 at (3239, 4712) size 314x201
-   B148 at (3182, 5652) size 311x263
-   B149 at (2493, 1662) size 204x295
-   B150 at (4980, 645) size 97x54
-   B151 at (1690, 6793) size 238x217
-   B152 at (3681, 3069) size 362x198
-   B153 at (1926, 1343) size 274x86
-   B154 at (538, 3041) size 329x169
-   B155 at (1745, 4582) size 31x142
-   B156 at (3243, 5936) size 238x84
-   B157 at (2200, 1343) size 231x240
-   B158 at (3761, 1245) size 305x313
-   B159 at (5983, 2670) size 166x386
-   B160 at (733, 4892) size 247x255
-   B161 at (813, 7454) size 370x368
-   B162 at (1255, 975) size 71x340
-   B163 at (1851, 1090) size 312x183
-   B164 at (4465, 5464) size 317x314
-   B165 at (4733, 2159) size 50x242
-   B166 at (1607, 6572) size 366x31
-   B167 at (236, 2312) size 302x76
-   B168 at (5359, 3189) size 60x256
-   B169 at (3493, 5740) size 251x109
-   B170 at (4567, 4486) size 227x270
-   B171 at (2785, 7162) size 203x325
-   B172 at (4416, 6097) size 274x380
-   B173 at (3453, 2686) size 116x329
-   B174 at (4717, 2862) size 64x190
-   B175 at (4043, 3069) size 165x82
-   B176 at (664, 1683) size 258x32
-   B177 at (3869, 4494) size 143x139
-   B178 at (3048, 5144) size 233x89
-   B179 at (2472, 2614) size 349x343
-   B180 at (3328, 4350) size 60x362
-   B181 at (3428, 1931) size 333x174
-   B182 at (6352, 1622) size 219x186
-   B183 at (1209, 4115) size 330x173
-   B184 at (1331, 6610) size 194x301
-   B185 at (1112, 3188) size 64x373
-   B186 at (4825, 6022) size 85x125
-   B187 at (544, 405) size 230x388
-   B188 at (2091, 1853) size 193x283
-   B189 at (2668, 4772) size 127x85
-   B190 at (5471, 1873) size 229x380
-   B191 at (480, 552) size 64x157
-   B192 at (3074, 1698) size 353x221
-   B193 at (3220, 2622) size 233x126
-   B194 at (1388, 4582) size 258x138
-   B195 at (1272, 420) size 375x194
-   B196 at (116, 237) size 60x185
-   B197 at (2495, 3125) size 138x81
-   B198 at (5661, 4671) size 219x105
-   B199 at (1209, 4288) size 325x219
-   B200 at (6352, 1808) size 117x235
-   B201 at (4939, 1068) size 41x262
-   B202 at (3239, 4350) size 89x293
-   B203 at (1034, 2547) size 78x200
-   B204 at (1332, 3753) size 365x315
-   B205 at (510, 0) size 313x210
-   B206 at (538, 2501) size 69x243
-   B207 at (3553, 4712) size 65x313
-   B208 at (967, 5465) size 364x206
-   B209 at (3453, 3299) size 305x181
-   B210 at (4224, 5816) size 241x92
-   B211 at (5668, 3189) size 108x230
-   B212 at (1926, 2674) size 326x194
-   B213 at (5452, 2576) size 207x234
-   B214 at (4567, 4808) size 52x352
-   B215 at (2091, 1583) size 212x270
-   B216 at (3499, 5400) size 241x32
-   B217 at (129, 1188) size 82x390
-   B218 at (2697, 1131) size 225x204
-   B219 at (461, 7294) size 352x157
-   B220 at (6171, 2253) size 135x328
-   B221 at (3371, 2379) size 206x243
-   B222 at (1769, 369) size 391x332
-   B223 at (5345, 2917) size 221x108
-   B224 at (0, 0) size 116x46
-   B225 at (1209, 4810) size 179x271
-   B226 at (715, 7058) size 347x236
-   B227 at (211, 1963) size 66x65
-   B228 at (3281, 5515) size 186x137
-   B229 at (1753, 5186) size 219x216
-   B230 at (4401, 4494) size 166x68
-   B231 at (1209, 4507) size 145x303
-   B232 at (3868, 2379) size 202x226
-   B233 at (3502, 0) size 54x394
-   B234 at (5163, 3980) size 102x148
-   B235 at (5471, 947) size 254x256
-   B236 at (3493, 5432) size 275x308
-   B237 at (5471, 1366) size 201x374
-   B238 at (2253, 3728) size 148x363
-   B239 at (1644, 3164) size 390x199
-   B240 at (2284, 1957) size 80x290
-   B241 at (4224, 6477) size 31x110
-   B242 at (5659, 2253) size 340x111
-   B243 at (2882, 4300) size 30x150
-   B244 at (5894, 1421) size 388x162
-   B245 at (2516, 6594) size 399x284
-   B246 at (5566, 2917) size 318x272
-   B247 at (1644, 3007) size 43x157
-   B248 at (4999, 2446) size 68x379
-   B249 at (1255, 1362) size 47x249
-   B250 at (2008, 3609) size 46x119
-   B251 at (3681, 2686) size 42x111
-   B252 at (5007, 1366) size 358x278
-   B253 at (1776, 4507) size 61x238
-   B254 at (5337, 4671) size 324x264
-   B255 at (774, 574) size 265x138
-   B256 at (3048, 4300) size 191x59
-   B257 at (3268, 3875) size 132x251
-   B258 at (1255, 2482) size 173x313
-   B259 at (863, 2397) size 171x109
-   B260 at (1354, 4507) size 372x75
-   B261 at (2666, 6878) size 119x42
-   B262 at (3618, 5036) size 239x364
-   B263 at (5485, 3189) size 183x127
-   B264 at (2677, 589) size 253x298
-   B265 at (2873, 3764) size 52x388
-   B266 at (4208, 3069) size 321x54
-   B267 at (1388, 4720) size 357x285
-   B268 at (4465, 6022) size 360x75
-   B269 at (2585, 4152) size 400x148
-   B270 at (3493, 6029) size 391x125
-   B271 at (4546, 1640) size 99x169
-   B272 at (3239, 5025) size 260x119
-   B273 at (5700, 1806) size 282x175
-   B274 at (4416, 6955) size 148x98
-   B275 at (1525, 6610) size 82x105
-   B276 at (5145, 2200) size 47x131
-   B277 at (2195, 6012) size 341x97
-   B278 at (2091, 2247) size 381x38
-   B279 at (3239, 4176) size 105x174
-   B280 at (1972, 5186) size 221x197
-   B281 at (1651, 706) size 200x43
-   B282 at (3036, 5915) size 207x362
-   B283 at (1039, 922) size 216x360
-   B284 at (2091, 2285) size 248x126
-   B285 at (5192, 1644) size 70x229
-   B286 at (2034, 3211) size 51x361
-   B287 at (4111, 5232) size 290x271
-   B288 at (2925, 3764) size 308x280
-   B289 at (5700, 1421) size 190x201
-   B290 at (2253, 4296) size 332x77
-   B291 at (3758, 3875) size 136x125
-   B292 at (2221, 4803) size 95x200
-   B293 at (6282, 947) size 320x338
-   B294 at (2585, 4437) size 259x160
-   B295 at (3048, 4044) size 123x169
-   B296 at (5383, 645) size 179x302
-   B297 at (5983, 2409) size 188x261
-   B298 at (4608, 3189) size 391x259
-   B299 at (1926, 2411) size 310x263
-   B300 at (1973, 6572) size 222x117
-   B301 at (1062, 7221) size 321x233
-   B302 at (2922, 1244) size 49x248
-   B303 at (3577, 2379) size 146x123
-   B304 at (1753, 5112) size 118x74
-   B305 at (4980, 533) size 99x112
-   B306 at (1668, 614) size 101x92
-   B307 at (3868, 1931) size 368x265
-   B308 at (4943, 2159) size 158x41
-   B309 at (2922, 1068) size 188x176
-   B310 at (5904, 947) size 245x323
-   B311 at (3744, 5816) size 146x120
-   B312 at (4665, 5160) size 208x94
-   B313 at (867, 4810) size 87x82
-   B314 at (4794, 4486) size 135x322
-   B315 at (664, 1362) size 362x94
-   B316 at (3884, 5936) size 190x73
-   B317 at (4070, 2758) size 141x311
-   B318 at (413, 0) size 50x163
-   B319 at (2561, 6277) size 391x120
-   B320 at (3074, 1492) size 91x206
-   B321 at (5562, 533) size 168x96
-   B322 at (3768, 5432) size 343x248
-   B323 at (1761, 216) size 217x153
-   B324 at (2429, 961) size 254x170
-   B325 at (400, 5754) size 315x53
-   B326 at (5700, 1622) size 194x184
-   B327 at (3453, 3015) size 228x284
-   B328 at (3924, 394) size 124x140
-   B329 at (4273, 3856) size 340x324
-   B330 at (727, 3210) size 113x375
-   B331 at (1331, 6312) size 216x298
-   B332 at (538, 3210) size 189x266
-   B333 at (0, 4115) size 400x72
-   B334 at (5672, 1270) size 353x151
-   B335 at (867, 3561) size 342x316
-   B336 at (116, 0) size 297x237
-   B337 at (1776, 4296) size 295x196
-   B338 at (4783, 2200) size 362x246
-   B339 at (5088, 5232) size 62x178
-   B340 at (2871, 2665) size 158x252
-   B341 at (4608, 2862) size 109x327
-   B342 at (1851, 757) size 340x333
-   B343 at (1255, 2868) size 332x320
-   B344 at (4629, 2159) size 104x214
-   B345 at (4468, 2465) size 135x238
-   B346 at (1272, 614) size 148x175
-   B347 at (3428, 2105) size 285x274
-   B348 at (2135, 3211) size 49x94
-   B349 at (4546, 1809) size 397x300
-   B350 at (2090, 6849) size 338x360
-   B351 at (2668, 4597) size 380x175
-   B352 at (4465, 5160) size 200x304
-   B353 at (0, 2082) size 236x327
-   B354 at (2429, 757) size 248x92
-   B355 at (1230, 3363) size 343x246
-   B356 at (5265, 4583) size 37x88
-   B357 at (4939, 0) size 140x220
-   B358 at (1331, 6270) size 91x42
-   B359 at (5659, 2576) size 324x341
-   B360 at (4468, 2109) size 161x356
-   B361 at (774, 216) size 339x278
-   B362 at (0, 7454) size 189x58
-   B363 at (2677, 887) size 202x74
-   B364 at (544, 1188) size 69x57
-   B365 at (1034, 2482) size 196x65
-   B366 at (3618, 4494) size 251x360
-   B367 at (607, 2501) size 256x330
-   B368 at (1690, 7010) size 400x211
-   B369 at (1809, 2868) size 186x139
-   B370 at (2085, 3211) size 50x246
-   B371 at (4311, 3458) size 284x398
-   B372 at (2472, 2247) size 79x163
-   B373 at (4066, 1068) size 191x50
-   B374 at (4416, 6477) size 75x197
-   B375 at (3758, 3475) size 177x400
-   B376 at (4873, 5068) size 215x246
-   B377 at (4782, 5729) size 229x293
-   B378 at (3759, 4000) size 48x297
-   B379 at (1457, 1795) size 352x70
-   B380 at (538, 2397) size 288x104
-   B381 at (4056, 4000) size 172x215
-   B382 at (1326, 975) size 175x387
-   B383 at (5192, 2186) size 75x390
-   B384 at (1255, 2082) size 74x230
-   B385 at (1331, 5465) size 279x309
-   B386 at (3268, 4126) size 86x50
-   B387 at (3493, 7053) size 229x129
-   B388 at (2821, 2614) size 50x92
-   B389 at (1501, 975) size 150x174
-   B390 at (1388, 5112) size 365x353
-   B391 at (365, 237) size 145x168
-   B392 at (4782, 5410) size 326x319
-   B393 at (4056, 3875) size 217x116
-   B394 at (3400, 4000) size 359x281
-   B395 at (2922, 1492) size 152x162
-   B396 at (4613, 3856) size 104x124
-   B397 at (2193, 5112) size 127x211
-   B398 at (4999, 2862) size 37x234
-   B399 at (2410, 6594) size 106x255
-   B400 at (2677, 233) size 249x356
+   B1 at (675, 1521) size 91x79 rotate no
+   B2 at (2184, 286) size 37x49 rotate yes
+   B3 at (1704, 1037) size 59x40 rotate no
+   B4 at (1576, 1444) size 78x74 rotate no
+   B5 at (49, 104) size 69x49 rotate no
+   B6 at (1106, 457) size 97x58 rotate yes
+   B7 at (766, 1651) size 61x67 rotate no
+   B8 at (505, 2136) size 73x41 rotate yes
+   B9 at (1644, 1518) size 53x55 rotate no
+   B10 at (686, 470) size 56x94 rotate no
+   B11 at (925, 1632) size 64x46 rotate no
+   B12 at (907, 36) size 63x57 rotate yes
+   B13 at (1749, 1292) size 66x90 rotate no
+   B14 at (1814, 596) size 32x73 rotate no
+   B15 at (1654, 1296) size 59x75 rotate no
+   B16 at (884, 1708) size 50x40 rotate no
+   B17 at (1486, 1054) size 77x73 rotate no
+   B18 at (792, 1393) size 50x81 rotate no
+   B19 at (1108, 1868) size 69x93 rotate no
+   B20 at (333, 0) size 88x40 rotate no
+   B21 at (1291, 509) size 35x63 rotate no
+   B22 at (506, 1139) size 66x51 rotate yes
+   B23 at (598, 1414) size 98x83 rotate no
+   B24 at (407, 117) size 50x35 rotate no
+   B25 at (1413, 956) size 36x98 rotate no
+   B26 at (89, 476) size 39x91 rotate no
+   B27 at (688, 1284) size 35x38 rotate no
+   B28 at (551, 1284) size 78x59 rotate no
+   B29 at (705, 958) size 76x62 rotate no
+   B30 at (1056, 838) size 81x31 rotate no
+   B31 at (1213, 324) size 58x67 rotate no
+   B32 at (159, 860) size 80x62 rotate no
+   B33 at (1203, 265) size 89x44 rotate no
+   B34 at (979, 958) size 56x77 rotate no
+   B35 at (357, 181) size 68x90 rotate no
+   B36 at (1504, 849) size 31x100 rotate no
+   B37 at (1415, 1254) size 71x81 rotate no
+   B38 at (610, 429) size 76x89 rotate yes
+   B39 at (977, 2069) size 42x45 rotate no
+   B40 at (1239, 699) size 52x53 rotate yes
+   B41 at (516, 390) size 45x48 rotate no
+   B42 at (973, 838) size 83x34 rotate no
+   B43 at (163, 381) size 31x95 rotate no
+   B44 at (641, 1718) size 36x47 rotate no
+   B45 at (939, 1972) size 38x51 rotate no
+   B46 at (1749, 1219) size 42x73 rotate no
+   B47 at (679, 1765) size 32x81 rotate no
+   B48 at (944, 265) size 78x56 rotate no
+   B49 at (1791, 1155) size 36x85 rotate no
+   B50 at (91, 2272) size 35x54 rotate no
+   B51 at (111, 153) size 52x87 rotate yes
+   B52 at (1140, 1481) size 47x59 rotate no
+   B53 at (916, 958) size 63x89 rotate no
+   B54 at (497, 1520) size 47x31 rotate no
+   B55 at (1716, 849) size 98x33 rotate no
+   B56 at (821, 182) size 52x62 rotate no
+   B57 at (501, 1822) size 94x64 rotate yes
+   B58 at (743, 357) size 75x72 rotate yes
+   B59 at (827, 1651) size 57x31 rotate no
+   B60 at (881, 0) size 55x36 rotate no
+   B61 at (2056, 632) size 59x43 rotate no
+   B62 at (297, 0) size 36x65 rotate no
+   B63 at (357, 65) size 83x42 rotate yes
+   B64 at (1610, 1219) size 94x51 rotate no
+   B65 at (1443, 1696) size 71x81 rotate no
+   B66 at (1008, 1878) size 100x94 rotate no
+   B67 at (1352, 704) size 100x83 rotate no
+   B68 at (1022, 265) size 54x56 rotate no
+   B69 at (1144, 1743) size 52x39 rotate no
+   B70 at (1383, 386) size 98x42 rotate no
+   B71 at (603, 2044) size 65x49 rotate no
+   B72 at (668, 1964) size 86x52 rotate no
+   B73 at (1297, 391) size 86x47 rotate yes
+   B74 at (679, 40) size 56x58 rotate no
+   B75 at (880, 455) size 56x51 rotate no
+   B76 at (91, 1709) size 33x67 rotate no
+   B77 at (544, 1500) size 83x91 rotate no
+   B78 at (503, 197) size 71x35 rotate no
+   B79 at (644, 1284) size 44x35 rotate no
+   B80 at (1008, 1793) size 57x42 rotate no
+   B81 at (1754, 537) size 60x84 rotate yes
+   B82 at (1576, 1645) size 68x51 rotate no
+   B83 at (1295, 1951) size 87x78 rotate no
+   B84 at (1050, 751) size 81x87 rotate no
+   B85 at (1170, 1212) size 31x66 rotate no
+   B86 at (1529, 611) size 36x91 rotate no
+   B87 at (199, 691) size 53x40 rotate no
+   B88 at (635, 2115) size 69x40 rotate no
+   B89 at (357, 117) size 50x64 rotate no
+   B90 at (645, 916) size 60x63 rotate no
+   B91 at (1196, 1831) size 61x52 rotate no
+   B92 at (1564, 1251) size 33x82 rotate no
+   B93 at (1345, 572) size 83x61 rotate no
+   B94 at (506, 1190) size 47x93 rotate no
+   B95 at (869, 1111) size 39x70 rotate no
+   B96 at (1452, 850) size 34x51 rotate no
+   B97 at (1342, 1464) size 34x59 rotate no
+   B98 at (1050, 589) size 48x92 rotate no
+   B99 at (503, 232) size 82x67 rotate no
+   B100 at (916, 1209) size 91x79 rotate no
+   B101 at (247, 1756) size 90x46 rotate no
+   B102 at (440, 65) size 89x52 rotate yes
+   B103 at (489, 694) size 60x40 rotate no
+   B104 at (2149, 286) size 35x64 rotate yes
+   B105 at (0, 104) size 49x78 rotate yes
+   B106 at (91, 1639) size 97x70 rotate no
+   B107 at (1050, 681) size 88x70 rotate no
+   B108 at (1332, 1054) size 37x83 rotate no
+   B109 at (820, 511) size 60x77 rotate no
+   B110 at (49, 153) size 62x63 rotate no
+   B111 at (501, 1722) size 52x100 rotate no
+   B112 at (126, 1283) size 83x85 rotate no
+   B113 at (469, 1886) size 86x73 rotate no
+   B114 at (362, 1613) size 67x36 rotate no
+   B115 at (696, 1414) size 56x60 rotate no
+   B116 at (1193, 1659) size 77x84 rotate no
+   B117 at (469, 1959) size 82x85 rotate no
+   B118 at (1846, 596) size 30x54 rotate no
+   B119 at (1979, 232) size 58x84 rotate no
+   B120 at (1271, 1309) size 61x84 rotate no
+   B121 at (49, 246) size 31x42 rotate no
+   B122 at (1137, 1114) size 78x95 rotate no
+   B123 at (1588, 32) size 48x84 rotate no
+   B124 at (188, 1649) size 59x96 rotate no
+   B125 at (1428, 438) size 76x99 rotate no
+   B126 at (869, 1181) size 47x38 rotate no
+   B127 at (127, 854) size 32x81 rotate no
+   B128 at (1076, 265) size 58x59 rotate no
+   B129 at (1224, 1480) size 82x96 rotate no
+   B130 at (1698, 1523) size 34x77 rotate no
+   B131 at (1138, 515) size 75x74 rotate no
+   B132 at (1108, 1961) size 55x69 rotate no
+   B133 at (818, 357) size 32x98 rotate no
+   B134 at (389, 518) size 100x62 rotate no
+   B135 at (723, 1219) size 75x34 rotate no
+   B136 at (337, 2175) size 96x52 rotate no
+   B137 at (1267, 1051) size 64x90 rotate no
+   B138 at (282, 1544) size 80x41 rotate no
+   B139 at (389, 740) size 56x42 rotate no
+   B140 at (199, 381) size 62x44 rotate no
+   B141 at (610, 1765) size 69x62 rotate no
+   B142 at (199, 246) size 49x99 rotate yes
+   B143 at (766, 121) size 55x72 rotate no
+   B144 at (49, 796) size 77x48 rotate no
+   B145 at (1814, 537) size 72x59 rotate no
+   B146 at (821, 121) size 60x61 rotate no
+   B147 at (994, 1481) size 62x72 rotate no
+   B148 at (934, 1746) size 74x62 rotate no
+   B149 at (880, 511) size 63x83 rotate no
+   B150 at (1588, 179) size 34x51 rotate no
+   B151 at (505, 2177) size 69x31 rotate no
+   B152 at (1233, 956) size 93x61 rotate no
+   B153 at (686, 429) size 40x41 rotate no
+   B154 at (127, 935) size 56x63 rotate no
+   B155 at (512, 1438) size 30x51 rotate no
+   B156 at (939, 1808) size 40x97 rotate no
+   B157 at (742, 429) size 70x82 rotate no
+   B158 at (1213, 410) size 84x99 rotate no
+   B159 at (1958, 761) size 98x96 rotate no
+   B160 at (209, 1544) size 73x95 rotate no
+   B161 at (180, 2330) size 94x47 rotate no
+   B162 at (389, 299) size 89x46 rotate no
+   B163 at (684, 357) size 59x69 rotate no
+   B164 at (1306, 1609) size 84x74 rotate no
+   B165 at (1579, 704) size 70x32 rotate no
+   B166 at (505, 2044) size 30x92 rotate no
+   B167 at (89, 691) size 38x97 rotate no
+   B168 at (1791, 949) size 73x68 rotate no
+   B169 at (1008, 1715) size 72x78 rotate no
+   B170 at (1485, 1402) size 76x39 rotate no
+   B171 at (760, 2114) size 86x58 rotate no
+   B172 at (1257, 1831) size 97x62 rotate no
+   B173 at (1185, 838) size 46x100 rotate no
+   B174 at (1593, 949) size 60x88 rotate no
+   B175 at (1330, 956) size 40x95 rotate no
+   B176 at (261, 518) size 30x58 rotate no
+   B177 at (1342, 1402) size 51x62 rotate no
+   B178 at (884, 1632) size 41x76 rotate no
+   B179 at (825, 838) size 91x69 rotate no
+   B180 at (1087, 1383) size 35x68 rotate no
+   B181 at (1138, 589) size 57x68 rotate no
+   B182 at (2115, 503) size 59x87 rotate no
+   B183 at (411, 1284) size 87x41 rotate no
+   B184 at (362, 2105) size 81x70 rotate no
+   B185 at (411, 948) size 95x77 rotate no
+   B186 at (1395, 1772) size 48x40 rotate no
+   B187 at (199, 146) size 98x100 rotate no
+   B188 at (742, 607) size 78x87 rotate no
+   B189 at (766, 1603) size 40x48 rotate no
+   B190 at (1886, 537) size 68x41 rotate no
+   B191 at (163, 153) size 36x65 rotate no
+   B192 at (1050, 515) size 66x74 rotate no
+   B193 at (1137, 838) size 48x50 rotate no
+   B194 at (462, 1438) size 50x82 rotate no
+   B195 at (425, 152) size 61x45 rotate no
+   B196 at (33, 61) size 59x43 rotate no
+   B197 at (869, 1047) size 50x64 rotate no
+   B198 at (1742, 1448) size 44x97 rotate no
+   B199 at (373, 1325) size 86x66 rotate yes
+   B200 at (2115, 590) size 69x34 rotate no
+   B201 at (1514, 324) size 74x70 rotate no
+   B202 at (1007, 1383) size 80x98 rotate no
+   B203 at (349, 875) size 62x66 rotate no
+   B204 at (553, 1190) size 84x94 rotate no
+   B205 at (212, 0) size 64x78 rotate no
+   B206 at (127, 796) size 70x58 rotate no
+   B207 at (1056, 1481) size 84x73 rotate no
+   B208 at (247, 1669) size 63x72 rotate no
+   B209 at (1185, 1051) size 82x63 rotate no
+   B210 at (1196, 1743) size 41x88 rotate no
+   B211 at (1958, 894) size 68x55 rotate no
+   B212 at (686, 823) size 61x60 rotate no
+   B213 at (1814, 770) size 63x41 rotate no
+   B214 at (1485, 1444) size 91x47 rotate no
+   B215 at (742, 511) size 76x96 rotate no
+   B216 at (1032, 1599) size 30x63 rotate no
+   B217 at (49, 345) size 40x99 rotate no
+   B218 at (943, 357) size 63x91 rotate no
+   B219 at (126, 2272) size 54x86 rotate no
+   B220 at (2056, 675) size 50x54 rotate no
+   B221 at (1131, 751) size 70x86 rotate no
+   B222 at (679, 121) size 87x64 rotate no
+   B223 at (1763, 882) size 45x32 rotate no
+   B224 at (0, 0) size 33x100 rotate no
+   B225 at (373, 1459) size 76x67 rotate no
+   B226 at (152, 2227) size 69x45 rotate no
+   B227 at (89, 567) size 36x91 rotate no
+   B228 at (934, 1678) size 50x68 rotate no
+   B229 at (501, 1658) size 66x64 rotate no
+   B230 at (1393, 1402) size 92x40 rotate no
+   B231 at (373, 1391) size 89x68 rotate no
+   B232 at (1291, 699) size 61x35 rotate no
+   B233 at (1134, 0) size 83x36 rotate no
+   B234 at (1704, 1219) size 45x77 rotate no
+   B235 at (1886, 265) size 93x54 rotate no
+   B236 at (1008, 1662) size 70x52 rotate no
+   B237 at (1886, 438) size 93x76 rotate no
+   B238 at (723, 1253) size 37x48 rotate no
+   B239 at (549, 1009) size 60x99 rotate no
+   B240 at (820, 607) size 99x89 rotate yes
+   B241 at (1196, 1893) size 99x89 rotate no
+   B242 at (1886, 632) size 66x30 rotate no
+   B243 at (842, 1393) size 71x98 rotate no
+   B244 at (2066, 403) size 83x100 rotate no
+   B245 at (739, 2023) size 33x85 rotate no
+   B246 at (1814, 862) size 68x32 rotate no
+   B247 at (549, 916) size 96x93 rotate yes
+   B248 at (1686, 849) size 30x33 rotate no
+   B249 at (389, 438) size 88x33 rotate no
+   B250 at (637, 1147) size 54x32 rotate no
+   B251 at (1233, 837) size 97x92 rotate no
+   B252 at (1565, 438) size 52x36 rotate no
+   B253 at (551, 1414) size 47x86 rotate no
+   B254 at (1698, 1448) size 44x75 rotate no
+   B255 at (297, 181) size 60x87 rotate yes
+   B256 at (913, 1393) size 81x49 rotate no
+   B257 at (1201, 1212) size 70x57 rotate no
+   B258 at (421, 782) size 80x57 rotate no
+   B259 at (297, 734) size 52x95 rotate no
+   B260 at (462, 1391) size 89x47 rotate no
+   B261 at (704, 2115) size 56x70 rotate no
+   B262 at (1140, 1540) size 53x59 rotate no
+   B263 at (1864, 949) size 94x72 rotate no
+   B264 at (907, 167) size 97x98 rotate no
+   B265 at (1007, 1209) size 74x85 rotate no
+   B266 at (1370, 956) size 43x92 rotate no
+   B267 at (462, 1520) size 35x93 rotate no
+   B268 at (1306, 1772) size 70x52 rotate no
+   B269 at (792, 1294) size 72x99 rotate no
+   B270 at (1008, 1835) size 79x43 rotate no
+   B271 at (1428, 537) size 86x74 rotate no
+   B272 at (994, 1554) size 38x78 rotate no
+   B273 at (1954, 580) size 57x52 rotate no
+   B274 at (1295, 2029) size 79x40 rotate no
+   B275 at (443, 2105) size 62x33 rotate no
+   B276 at (1685, 760) size 69x89 rotate no
+   B277 at (603, 1886) size 58x31 rotate no
+   B278 at (742, 696) size 54x44 rotate no
+   B279 at (1170, 1317) size 54x66 rotate no
+   B280 at (567, 1658) size 43x62 rotate no
+   B281 at (610, 272) size 74x63 rotate no
+   B282 at (884, 1808) size 55x93 rotate no
+   B283 at (357, 271) size 32x71 rotate no
+   B284 at (742, 740) size 83x37 rotate no
+   B285 at (1754, 474) size 31x34 rotate no
+   B286 at (637, 1020) size 51x76 rotate no
+   B287 at (1224, 1576) size 75x83 rotate no
+   B288 at (1081, 1209) size 44x60 rotate no
+   B289 at (1979, 403) size 87x99 rotate yes
+   B290 at (696, 1343) size 96x50 rotate no
+   B291 at (1271, 1212) size 34x42 rotate no
+   B292 at (627, 1500) size 48x85 rotate no
+   B293 at (2149, 232) size 49x54 rotate no
+   B294 at (792, 1474) size 34x47 rotate no
+   B295 at (1081, 1269) size 89x58 rotate no
+   B296 at (1814, 158) size 52x74 rotate no
+   B297 at (1932, 662) size 37x99 rotate no
+   B298 at (1603, 1037) size 83x118 rotate no
+   B299 at (686, 777) size 66x46 rotate yes
+   B300 at (535, 2044) size 68x85 rotate no
+   B301 at (247, 2259) size 33x71 rotate no
+   B302 at (1006, 410) size 52x47 rotate no
+   B303 at (1201, 699) size 38x46 rotate no
+   B304 at (501, 1613) size 43x45 rotate no
+   B305 at (1588, 116) size 43x42 rotate no
+   B306 at (585, 197) size 94x75 rotate no
+   B307 at (1291, 589) size 54x32 rotate no
+   B308 at (1649, 702) size 60x58 rotate no
+   B309 at (1006, 324) size 71x86 rotate no
+   B310 at (2037, 232) size 47x52 rotate no
+   B311 at (1080, 1743) size 64x42 rotate no
+   B312 at (1411, 1518) size 41x40 rotate no
+   B313 at (292, 1459) size 50x85 rotate no
+   B314 at (1561, 1402) size 93x42 rotate no
+   B315 at (261, 398) size 60x38 rotate no
+   B316 at (1087, 1785) size 51x83 rotate no
+   B317 at (1352, 901) size 34x55 rotate no
+   B318 at (113, 0) size 99x47 rotate no
+   B319 at (711, 1901) size 41x63 rotate no
+   B320 at (1050, 457) size 56x42 rotate no
+   B321 at (1866, 116) size 89x71 rotate no
+   B322 at (1078, 1662) size 65x53 rotate no
+   B323 at (529, 65) size 73x56 rotate no
+   B324 at (818, 315) size 84x34 rotate no
+   B325 at (91, 1776) size 61x59 rotate no
+   B326 at (1979, 502) size 67x78 rotate no
+   B327 at (1185, 938) size 48x51 rotate no
+   B328 at (1292, 93) size 89x86 rotate no
+   B329 at (1564, 1155) size 46x96 rotate no
+   B330 at (227, 998) size 65x81 rotate no
+   B331 at (362, 2045) size 75x60 rotate yes
+   B332 at (127, 998) size 100x38 rotate no
+   B333 at (0, 1283) size 91x53 rotate no
+   B334 at (1979, 319) size 89x84 rotate no
+   B335 at (292, 1025) size 81x69 rotate no
+   B336 at (33, 0) size 80x61 rotate no
+   B337 at (551, 1343) size 93x71 rotate no
+   B338 at (1649, 760) size 36x58 rotate no
+   B339 at (1644, 1573) size 54x72 rotate no
+   B340 at (973, 872) size 45x86 rotate no
+   B341 at (1504, 949) size 89x88 rotate no
+   B342 at (684, 272) size 87x85 rotate no
+   B343 at (421, 883) size 44x65 rotate no
+   B344 at (1529, 704) size 50x69 rotate yes
+   B345 at (1452, 793) size 52x57 rotate no
+   B346 at (425, 197) size 78x76 rotate no
+   B347 at (1138, 657) size 33x42 rotate no
+   B348 at (788, 1047) size 81x100 rotate no
+   B349 at (1428, 611) size 89x93 rotate no
+   B350 at (578, 2129) size 57x97 rotate no
+   B351 at (792, 1521) size 62x82 rotate no
+   B352 at (1342, 1523) size 69x86 rotate no
+   B353 at (0, 658) size 42x71 rotate no
+   B354 at (818, 244) size 89x71 rotate no
+   B355 at (506, 1108) size 41x31 rotate yes
+   B356 at (1749, 1382) size 51x66 rotate no
+   B357 at (1514, 0) size 41x32 rotate no
+   B358 at (362, 1959) size 89x86 rotate no
+   B359 at (1877, 770) size 55x92 rotate no
+   B360 at (1452, 704) size 77x89 rotate yes
+   B361 at (297, 78) size 60x35 rotate no
+   B362 at (0, 2358) size 62x38 rotate no
+   B363 at (907, 265) size 37x35 rotate no
+   B364 at (199, 345) size 61x36 rotate no
+   B365 at (349, 782) size 72x93 rotate no
+   B366 at (1269, 1393) size 73x87 rotate no
+   B367 at (197, 796) size 100x64 rotate no
+   B368 at (443, 2208) size 59x51 rotate no
+   B369 at (610, 883) size 71x33 rotate yes
+   B370 at (688, 1020) size 100x78 rotate no
+   B371 at (1564, 1054) size 39x55 rotate no
+   B372 at (825, 696) size 33x60 rotate no
+   B373 at (1297, 324) size 38x62 rotate no
+   B374 at (1295, 1893) size 100x58 rotate no
+   B375 at (1267, 1141) size 65x71 rotate no
+   B376 at (1576, 1518) size 68x80 rotate no
+   B377 at (1390, 1691) size 33x81 rotate no
+   B378 at (1324, 1254) size 91x37 rotate no
+   B379 at (489, 564) size 79x44 rotate no
+   B380 at (128, 731) size 57x65 rotate no
+   B381 at (1486, 1304) size 57x98 rotate no
+   B382 at (478, 299) size 38x99 rotate yes
+   B383 at (1754, 702) size 38x68 rotate no
+   B384 at (389, 608) size 77x83 rotate no
+   B385 at (429, 1722) size 40x34 rotate no
+   B386 at (1201, 1269) size 68x48 rotate no
+   B387 at (1019, 2069) size 33x42 rotate no
+   B388 at (916, 838) size 57x53 rotate no
+   B389 at (516, 299) size 94x91 rotate no
+   B390 at (449, 1613) size 52x56 rotate no
+   B391 at (118, 61) size 86x85 rotate no
+   B392 at (1411, 1645) size 65x46 rotate no
+   B393 at (1486, 1212) size 78x92 rotate yes
+   B394 at (1271, 1254) size 53x55 rotate no
+   B395 at (1006, 457) size 44x48 rotate no
+   B396 at (1610, 1155) size 48x64 rotate no
+   B397 at (610, 1603) size 31x69 rotate no
+   B398 at (1686, 949) size 44x73 rotate no
+   B399 at (668, 2023) size 71x92 rotate no
+   B400 at (907, 93) size 79x74 rotate yes
 
 Quality metrics:
-   total area = 6637x7822
-   total HPWL = 7.58451e+06
-   decoding time = 57.8848s
+   total area = 2221x2396
+   total HPWL = 370657
+   consumed memory = 83488 KiB
+   decoding time = 23.9751s

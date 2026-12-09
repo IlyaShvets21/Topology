@@ -1,0 +1,48 @@
+
+Placement:
+   B1 at (214, 298) size 91x79 rotate no
+   B2 at (214, 467) size 49x37 rotate no
+   B3 at (314, 467) size 59x40 rotate no
+   B4 at (52, 363) size 74x78 rotate yes
+   B5 at (153, 83) size 69x49 rotate no
+   B6 at (0, 497) size 97x58 rotate yes
+   B7 at (476, 75) size 61x67 rotate no
+   B8 at (97, 497) size 73x41 rotate yes
+   B9 at (126, 363) size 53x55 rotate no
+   B10 at (52, 441) size 94x56 rotate yes
+   B11 at (0, 171) size 64x46 rotate no
+   B12 at (429, 377) size 57x63 rotate no
+   B13 at (0, 0) size 66x90 rotate no
+   B14 at (52, 331) size 73x32 rotate yes
+   B15 at (365, 0) size 59x75 rotate no
+   B16 at (426, 132) size 50x40 rotate no
+   B17 at (204, 221) size 73x77 rotate yes
+   B18 at (379, 377) size 50x81 rotate no
+   B19 at (333, 132) size 93x69 rotate yes
+   B20 at (277, 83) size 88x40 rotate no
+   B21 at (179, 363) size 35x63 rotate no
+   B22 at (263, 467) size 51x66 rotate no
+   B23 at (66, 0) size 98x83 rotate no
+   B24 at (214, 377) size 35x50 rotate yes
+   B25 at (222, 0) size 98x36 rotate yes
+   B26 at (170, 567) size 39x91 rotate no
+   B27 at (0, 293) size 35x38 rotate no
+   B28 at (64, 215) size 59x78 rotate yes
+   B29 at (0, 555) size 76x62 rotate no
+   B30 at (0, 90) size 31x81 rotate yes
+   B31 at (429, 246) size 58x67 rotate no
+   B32 at (249, 377) size 62x80 rotate yes
+   B33 at (64, 171) size 89x44 rotate no
+   B34 at (277, 221) size 56x77 rotate no
+   B35 at (311, 377) size 68x90 rotate no
+   B36 at (373, 467) size 31x100 rotate no
+   B37 at (123, 221) size 81x71 rotate yes
+   B38 at (153, 132) size 76x89 rotate yes
+   B39 at (429, 201) size 42x45 rotate no
+   B40 at (0, 331) size 52x53 rotate yes
+
+Quality metrics:
+   total area = 537x658
+   total HPWL = 10884
+   consumed memory = 89652 KiB
+   decoding time = 0.0349986s

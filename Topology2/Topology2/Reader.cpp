@@ -74,7 +74,6 @@ bool parseSequenceList(const QString& line, const QString& name, FileData& data)
         if (i + 1 < target.size()) out += ", ";
     }
     out += "]";
-    Logger::instance().log(out);
 
     return true;
 }
@@ -120,7 +119,6 @@ bool parseNetsList(const QString& line, const QString& name, NetsData& netsData,
         if (i + 1 < target.size()) out += ", ";
     }
     out += "]";
-    Logger::instance().log(out);
 
     return true;
 }
@@ -150,6 +148,8 @@ bool read(const QString& filename, FileData& data) {
     bool collectingB = false;
     bool collectingBlocksIds = false;
     QString bufferA, bufferB, bufferBlocksIds;
+
+    QStringList allErrors;
 
     while (!in.atEnd()) {
         const QString line = in.readLine();
@@ -201,6 +201,14 @@ bool read(const QString& filename, FileData& data) {
                     Logger::instance().log("Error: No data on the blocks is provided");
                     return false;
                 }
+                const int colonPos = t.indexOf(':');
+                if (colonPos != -1) {
+                    QString afterColon = t.mid(colonPos + 1).trimmed();
+                    if (afterColon.startsWith("[]")) {
+                        section = Section::Undefined;
+                        continue;
+                    }
+                }
                 section = Section::Nets;
             }
             else if (t.contains("\"decoder_params\"")) {
@@ -220,11 +228,7 @@ bool read(const QString& filename, FileData& data) {
         //Считывание параметров группы design
         if (section == Section::Design) {
             if (t == "}," || t == "}") {
-                QString error;
-                if (!Validator::isComplete(data.designData, error)) {
-                    Logger::instance().log("Error: " + error);
-                    return false;
-                }
+                Validator::isComplete(data.designData, allErrors);
                 ++designCount;
                 section = Section::Undefined;
                 continue;
@@ -254,11 +258,7 @@ bool read(const QString& filename, FileData& data) {
         //Считывание параметров группы blocks
         if (section == Section::Blocks) {
             if (t == "]," || t == "]") {
-                QString error;
-                if (!Validator::checkUniqueBlockIds(data.blocks, error)) {
-                    Logger::instance().log("Error: " + error);
-                    return false;
-                }
+                Validator::checkUniqueBlockIds(data.blocks, allErrors);
                 section = Section::Undefined;
                 continue;
             }
@@ -275,11 +275,7 @@ bool read(const QString& filename, FileData& data) {
             BlockData& blockData = data.blocks.last();
 
             if (t == "}," || t == "}") {
-                QString error;
-                if (!Validator::isComplete(blockData, error)) {
-                    Logger::instance().log("Error: " + error);
-                    return false;
-                }
+                Validator::isComplete(blockData, allErrors);
                 ++blocksCount;
                 continue;
             }
@@ -306,12 +302,8 @@ bool read(const QString& filename, FileData& data) {
                 blockData.height = value.toInt();
             }
             else if (key == "rotation_allowed") {
-                QString error;
                 bool parsed;
-                if (!Validator::parseBool(value, parsed, error, "allow_rotation_during_decode")) {
-                    Logger::instance().log("Error: " + error);
-                    return false;
-                }
+                Validator::parseBool(value, parsed, allErrors, "allow_rotation_during_decode");
                 blockData.rotationAllowed = parsed;
                 blockData.rotationAllowedSet = true;
             }
@@ -321,11 +313,7 @@ bool read(const QString& filename, FileData& data) {
         //Считывание параметров группы sequence_pair
         if (section == Section::SequencePair) {
             if (t == "}" || t == "},") {
-                QString error;
-                if (!Validator::checkSequencePair(data, error)) {
-                    Logger::instance().log("Error: " + error);
-                    return false;
-                }
+                Validator::checkSequencePair(data, allErrors);
                 section = Section::Undefined;
                 continue;
             }
@@ -374,6 +362,8 @@ bool read(const QString& filename, FileData& data) {
         if (section == Section::Nets) {
             if (t == "]," || t == "]") {
                 section = Section::Undefined;
+                collectingBlocksIds = false;
+                bufferBlocksIds.clear();
                 continue;
             }
 
@@ -391,21 +381,27 @@ bool read(const QString& filename, FileData& data) {
             NetsData& netsData = data.nets.last();
 
             if (t == "}," || t == "}") {
-                QString error;
-                if (!Validator::isComplete(netsData, error)) {
-                    Logger::instance().log("Error: " + error);
+                if (collectingBlocksIds) {
+                    Logger::instance().log("Error: 'block_ids' list is not closed with ']'.");
                     return false;
                 }
+                Validator::isComplete(netsData, allErrors);
                 ++netsCount;
                 continue;
             }
 
-            if (collectingBlocksIds) {
-                bufferBlocksIds += " " + t;
+            auto handleCollecting = [&](bool& collecting, QString& buffer, NetsData& nd) -> bool {
+                if (!collecting) return true;
+                buffer += " " + t;
                 if (t.contains(']')) {
-                    collectingBlocksIds = false;
-                    if (!parseNetsList(bufferBlocksIds, netsData.net_id, netsData, data)) return false;
+                    collecting = false;
+                    if (!parseNetsList(buffer, nd.net_id, nd, data)) return false;
                 }
+                return true;
+                };
+
+            if (collectingBlocksIds) {
+                if (!handleCollecting(collectingBlocksIds, bufferBlocksIds, netsData)) return false;
                 continue;
             }
 
@@ -424,10 +420,9 @@ bool read(const QString& filename, FileData& data) {
 
                 netsData.net_id = inner;
             }
-
             else if (key == "block_ids") {
                 if (t.contains(']')) {
-                    if (!parseNetsList(t, key,netsData, data)) return false;
+                    if (!parseNetsList(t, netsData.net_id, netsData, data)) return false;
                 }
                 else {
                     collectingBlocksIds = true;
@@ -440,11 +435,7 @@ bool read(const QString& filename, FileData& data) {
         //Считывание параметров группы decoder_params
         if (section == Section::DecoderParams) {
             if (t == "}" || t == "},") {
-                QString error;
-                if (!Validator::checkDecoderParams(data.decoderParamsData, error)) {
-                    Logger::instance().log("Error: " + error);
-                    return false;
-                }
+                Validator::checkDecoderParams(data.decoderParamsData, allErrors);
                 section = Section::Undefined;
                 continue;
             }
@@ -453,22 +444,14 @@ bool read(const QString& filename, FileData& data) {
             if (!parseKeyValue(t, key, value)) continue;
 
             if (key == "use_b_tree") {
-                QString error;
                 bool parsed;
-                if (!Validator::parseBool(value, parsed, error, "use_b_tree")) {
-                    Logger::instance().log("Error: " + error);
-                    return false;
-                }
+                Validator::parseBool(value, parsed, allErrors, "use_b_tree");
                 data.decoderParamsData.useBTree = parsed;
                 data.decoderParamsData.useBTreeSet = true;   
             }
             else if (key == "allow_rotation_during_decode") {
-                QString error;
                 bool parsed;
-                if (!Validator::parseBool(value, parsed, error, "allow_rotation_during_decode")) {
-                    Logger::instance().log("Error: " + error);
-                    return false;
-                }
+                Validator::parseBool(value, parsed, allErrors, "allow_rotation_during_decode");
                 data.decoderParamsData.allowRotationDuringDecode = parsed;
                 data.decoderParamsData.allowRotationSet = true;  
             }
@@ -483,15 +466,7 @@ bool read(const QString& filename, FileData& data) {
             else if (key == "use_tracing") {
                 QString error;
                 bool parsed;
-                if (!Validator::parseBool(value, parsed, error, "use_tracing")) {
-                    Logger::instance().log("Error: " + error);
-                    return false;
-                }
-                else if (Validator::parseBool(value, parsed, error, "use_tracing") 
-                    && (data.designData.lineSize <= 0 || data.designData.channelSize <= 0)) {
-                    Logger::instance().log("Error: line_size fnd channel_size must be positive when use_tracing: true");
-                    return false;
-                }
+                Validator::parseBool(value, parsed, allErrors, "use_tracing");
                 data.decoderParamsData.useTracing = parsed;
                 data.decoderParamsData.useTracingSet = true;
             }
@@ -499,10 +474,11 @@ bool read(const QString& filename, FileData& data) {
         }
     }
 
-    QString error;
-    if (!Validator::validateAll(data, error)) {
-        Logger::instance().log("Error: " + error);
+    if (!allErrors.isEmpty()) {
+        Logger::instance().log("Found " + QString::number(allErrors.size()) + " error(s):");
+        for (const QString& e : allErrors) Logger::instance().log("  - " + e);
         return false;
     }
+
     return true; 
 }

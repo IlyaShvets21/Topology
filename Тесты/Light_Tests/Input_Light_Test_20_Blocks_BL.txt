@@ -1,131 +1,131 @@
 {
   "design": {
-    "chip_width": 800,
-    "chip_height": 800,
+    "chip_width": 573,
+    "chip_height": 573,
     "grid_size": 10,
     "rotation_allowed": true,
     "line_size": 100
-    "channel_size" : 20
+    "channel_size": 20
   },
   "blocks": [
     {
       "id": "B1",
-      "width": 74,
-      "height": 65,
+      "width": 91,
+      "height": 79,
       "rotation_allowed": true
     },
     {
       "id": "B2",
-      "width": 44,
-      "height": 35,
+      "width": 49,
+      "height": 37,
       "rotation_allowed": true
     },
     {
       "id": "B3",
-      "width": 50,
-      "height": 37,
+      "width": 59,
+      "height": 40,
       "rotation_allowed": true
     },
     {
       "id": "B4",
-      "width": 64,
-      "height": 61,
+      "width": 78,
+      "height": 74,
       "rotation_allowed": true
     },
     {
       "id": "B5",
-      "width": 58,
-      "height": 43,
+      "width": 69,
+      "height": 49,
       "rotation_allowed": false
     },
     {
       "id": "B6",
-      "width": 50,
-      "height": 78,
+      "width": 58,
+      "height": 97,
       "rotation_allowed": true
     },
     {
       "id": "B7",
-      "width": 52,
-      "height": 57,
+      "width": 61,
+      "height": 67,
       "rotation_allowed": true
     },
     {
       "id": "B8",
-      "width": 38,
-      "height": 61,
-      "rotation_allowed": true
-    },
-    {
-      "id": "B9",
-      "width": 46,
-      "height": 48,
-      "rotation_allowed": true
-    },
-    {
-      "id": "B10",
-      "width": 48,
-      "height": 76,
-      "rotation_allowed": true
-    },
-    {
-      "id": "B11",
-      "width": 54,
-      "height": 41,
-      "rotation_allowed": false
-    },
-    {
-      "id": "B12",
-      "width": 49,
-      "height": 54,
-      "rotation_allowed": true
-    },
-    {
-      "id": "B13",
-      "width": 56,
+      "width": 41,
       "height": 73,
       "rotation_allowed": true
     },
     {
+      "id": "B9",
+      "width": 53,
+      "height": 55,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B10",
+      "width": 56,
+      "height": 94,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B11",
+      "width": 64,
+      "height": 46,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B12",
+      "width": 57,
+      "height": 63,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B13",
+      "width": 66,
+      "height": 90,
+      "rotation_allowed": true
+    },
+    {
       "id": "B14",
-      "width": 31,
-      "height": 60,
+      "width": 32,
+      "height": 73,
       "rotation_allowed": true
     },
     {
       "id": "B15",
-      "width": 51,
-      "height": 62,
+      "width": 59,
+      "height": 75,
       "rotation_allowed": false
     },
     {
       "id": "B16",
-      "width": 44,
-      "height": 37,
+      "width": 50,
+      "height": 40,
       "rotation_allowed": true
     },
     {
       "id": "B17",
-      "width": 64,
-      "height": 61,
+      "width": 77,
+      "height": 73,
       "rotation_allowed": true
     },
     {
       "id": "B18",
-      "width": 44,
-      "height": 66,
+      "width": 50,
+      "height": 81,
       "rotation_allowed": true
     },
     {
       "id": "B19",
-      "width": 58,
-      "height": 75,
+      "width": 69,
+      "height": 93,
       "rotation_allowed": true
     },
     {
       "id": "B20",
-      "width": 72,
-      "height": 37,
+      "width": 88,
+      "height": 40,
       "rotation_allowed": false
     }
   ],
@@ -146,7 +146,7 @@
     },
     {
       "net_id": "N2",
-      "block_ids": ["B18", "B11", "B8"]
+      "block_ids": ["B18", "B11", "B8", "B4"]
     },
     {
       "net_id": "N3",
@@ -154,20 +154,12 @@
     },
     {
       "net_id": "N4",
-      "block_ids": ["B16", "B11", "B15"]
-    },
-    {
-      "net_id": "N5",
-      "block_ids": ["B15", "B1"]
-    },
-    {
-      "net_id": "N6",
-      "block_ids": ["B11", "B13", "B10"]
+      "block_ids": ["B16", "B11"]
     }
   ],
   "decoder_params": {
     "use_b_tree": false,
-    "use_tracing": true
+    "use_tracing": false
     "allow_rotation_during_decode": true,
     "placement_strategy": "bottom_left"
   }

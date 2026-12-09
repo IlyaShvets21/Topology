@@ -1,51 +1,1426 @@
 {
   "design": {
-    "chip_width": 300,
-    "chip_height": 300,
+    "chip_width": 1803,
+    "chip_height": 1803,
     "grid_size": 10,
-    "line_size": 50,
+    "rotation_allowed": true,
+    "line_size": 100
     "channel_size": 20
-    },
+  },
   "blocks": [
-    { 
-      "id": "B1", 
-      "width": 40, 
-      "height": 30,  
-      "rotation_allowed": true  
+    {
+      "id": "B1",
+      "width": 91,
+      "height": 79,
+      "rotation_allowed": true
     },
-    { 
-      "id": "B2", 
-      "width": 80,  
-      "height": 30, 
-      "rotation_allowed": true  
+    {
+      "id": "B2",
+      "width": 49,
+      "height": 37,
+      "rotation_allowed": true
     },
-    { 
-      "id": "B3", 
-      "width": 60,  
-      "height": 40, 
-      "rotation_allowed": true  
-    }
-    { 
-      "id": "B4", 
-      "width": 50,  
-      "height": 50, 
-      "rotation_allowed": true  
+    {
+      "id": "B3",
+      "width": 59,
+      "height": 40,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B4",
+      "width": 78,
+      "height": 74,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B5",
+      "width": 69,
+      "height": 49,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B6",
+      "width": 58,
+      "height": 97,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B7",
+      "width": 61,
+      "height": 67,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B8",
+      "width": 41,
+      "height": 73,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B9",
+      "width": 53,
+      "height": 55,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B10",
+      "width": 56,
+      "height": 94,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B11",
+      "width": 64,
+      "height": 46,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B12",
+      "width": 57,
+      "height": 63,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B13",
+      "width": 66,
+      "height": 90,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B14",
+      "width": 32,
+      "height": 73,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B15",
+      "width": 59,
+      "height": 75,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B16",
+      "width": 50,
+      "height": 40,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B17",
+      "width": 77,
+      "height": 73,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B18",
+      "width": 50,
+      "height": 81,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B19",
+      "width": 69,
+      "height": 93,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B20",
+      "width": 88,
+      "height": 40,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B21",
+      "width": 35,
+      "height": 63,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B22",
+      "width": 51,
+      "height": 66,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B23",
+      "width": 98,
+      "height": 83,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B24",
+      "width": 50,
+      "height": 35,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B25",
+      "width": 36,
+      "height": 98,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B26",
+      "width": 39,
+      "height": 91,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B27",
+      "width": 35,
+      "height": 38,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B28",
+      "width": 78,
+      "height": 59,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B29",
+      "width": 76,
+      "height": 62,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B30",
+      "width": 81,
+      "height": 31,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B31",
+      "width": 58,
+      "height": 67,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B32",
+      "width": 80,
+      "height": 62,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B33",
+      "width": 89,
+      "height": 44,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B34",
+      "width": 56,
+      "height": 77,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B35",
+      "width": 68,
+      "height": 90,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B36",
+      "width": 31,
+      "height": 100,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B37",
+      "width": 71,
+      "height": 81,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B38",
+      "width": 89,
+      "height": 76,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B39",
+      "width": 42,
+      "height": 45,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B40",
+      "width": 53,
+      "height": 52,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B41",
+      "width": 45,
+      "height": 48,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B42",
+      "width": 83,
+      "height": 34,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B43",
+      "width": 31,
+      "height": 95,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B44",
+      "width": 36,
+      "height": 47,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B45",
+      "width": 38,
+      "height": 51,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B46",
+      "width": 42,
+      "height": 73,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B47",
+      "width": 32,
+      "height": 81,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B48",
+      "width": 78,
+      "height": 56,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B49",
+      "width": 36,
+      "height": 85,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B50",
+      "width": 35,
+      "height": 54,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B51",
+      "width": 87,
+      "height": 52,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B52",
+      "width": 47,
+      "height": 59,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B53",
+      "width": 63,
+      "height": 89,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B54",
+      "width": 47,
+      "height": 31,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B55",
+      "width": 98,
+      "height": 33,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B56",
+      "width": 52,
+      "height": 62,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B57",
+      "width": 64,
+      "height": 94,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B58",
+      "width": 72,
+      "height": 75,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B59",
+      "width": 57,
+      "height": 31,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B60",
+      "width": 55,
+      "height": 36,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B61",
+      "width": 59,
+      "height": 43,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B62",
+      "width": 36,
+      "height": 65,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B63",
+      "width": 42,
+      "height": 83,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B64",
+      "width": 94,
+      "height": 51,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B65",
+      "width": 71,
+      "height": 81,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B66",
+      "width": 100,
+      "height": 94,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B67",
+      "width": 100,
+      "height": 83,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B68",
+      "width": 54,
+      "height": 56,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B69",
+      "width": 52,
+      "height": 39,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B70",
+      "width": 98,
+      "height": 42,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B71",
+      "width": 65,
+      "height": 49,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B72",
+      "width": 86,
+      "height": 52,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B73",
+      "width": 47,
+      "height": 86,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B74",
+      "width": 56,
+      "height": 58,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B75",
+      "width": 56,
+      "height": 51,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B76",
+      "width": 33,
+      "height": 67,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B77",
+      "width": 83,
+      "height": 91,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B78",
+      "width": 71,
+      "height": 35,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B79",
+      "width": 44,
+      "height": 35,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B80",
+      "width": 57,
+      "height": 42,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B81",
+      "width": 84,
+      "height": 60,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B82",
+      "width": 68,
+      "height": 51,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B83",
+      "width": 87,
+      "height": 78,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B84",
+      "width": 81,
+      "height": 87,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B85",
+      "width": 31,
+      "height": 66,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B86",
+      "width": 36,
+      "height": 91,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B87",
+      "width": 53,
+      "height": 40,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B88",
+      "width": 69,
+      "height": 40,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B89",
+      "width": 50,
+      "height": 64,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B90",
+      "width": 60,
+      "height": 63,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B91",
+      "width": 61,
+      "height": 52,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B92",
+      "width": 33,
+      "height": 82,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B93",
+      "width": 83,
+      "height": 61,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B94",
+      "width": 47,
+      "height": 93,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B95",
+      "width": 39,
+      "height": 70,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B96",
+      "width": 34,
+      "height": 51,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B97",
+      "width": 34,
+      "height": 59,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B98",
+      "width": 48,
+      "height": 92,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B99",
+      "width": 82,
+      "height": 67,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B100",
+      "width": 91,
+      "height": 79,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B101",
+      "width": 90,
+      "height": 46,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B102",
+      "width": 52,
+      "height": 89,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B103",
+      "width": 60,
+      "height": 40,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B104",
+      "width": 64,
+      "height": 35,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B105",
+      "width": 78,
+      "height": 49,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B106",
+      "width": 97,
+      "height": 70,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B107",
+      "width": 88,
+      "height": 70,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B108",
+      "width": 37,
+      "height": 83,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B109",
+      "width": 60,
+      "height": 77,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B110",
+      "width": 62,
+      "height": 63,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B111",
+      "width": 52,
+      "height": 100,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B112",
+      "width": 83,
+      "height": 85,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B113",
+      "width": 86,
+      "height": 73,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B114",
+      "width": 67,
+      "height": 36,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B115",
+      "width": 56,
+      "height": 60,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B116",
+      "width": 77,
+      "height": 84,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B117",
+      "width": 82,
+      "height": 85,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B118",
+      "width": 30,
+      "height": 54,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B119",
+      "width": 58,
+      "height": 84,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B120",
+      "width": 61,
+      "height": 84,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B121",
+      "width": 31,
+      "height": 42,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B122",
+      "width": 78,
+      "height": 95,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B123",
+      "width": 48,
+      "height": 84,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B124",
+      "width": 59,
+      "height": 96,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B125",
+      "width": 76,
+      "height": 99,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B126",
+      "width": 47,
+      "height": 38,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B127",
+      "width": 32,
+      "height": 81,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B128",
+      "width": 58,
+      "height": 59,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B129",
+      "width": 82,
+      "height": 96,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B130",
+      "width": 34,
+      "height": 77,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B131",
+      "width": 75,
+      "height": 74,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B132",
+      "width": 55,
+      "height": 69,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B133",
+      "width": 32,
+      "height": 98,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B134",
+      "width": 100,
+      "height": 62,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B135",
+      "width": 75,
+      "height": 34,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B136",
+      "width": 96,
+      "height": 52,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B137",
+      "width": 64,
+      "height": 90,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B138",
+      "width": 80,
+      "height": 41,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B139",
+      "width": 56,
+      "height": 42,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B140",
+      "width": 62,
+      "height": 44,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B141",
+      "width": 69,
+      "height": 62,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B142",
+      "width": 99,
+      "height": 49,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B143",
+      "width": 55,
+      "height": 72,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B144",
+      "width": 77,
+      "height": 48,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B145",
+      "width": 72,
+      "height": 59,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B146",
+      "width": 60,
+      "height": 61,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B147",
+      "width": 62,
+      "height": 72,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B148",
+      "width": 74,
+      "height": 62,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B149",
+      "width": 63,
+      "height": 83,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B150",
+      "width": 34,
+      "height": 51,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B151",
+      "width": 69,
+      "height": 31,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B152",
+      "width": 93,
+      "height": 61,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B153",
+      "width": 40,
+      "height": 41,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B154",
+      "width": 56,
+      "height": 63,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B155",
+      "width": 30,
+      "height": 51,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B156",
+      "width": 40,
+      "height": 97,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B157",
+      "width": 70,
+      "height": 82,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B158",
+      "width": 84,
+      "height": 99,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B159",
+      "width": 98,
+      "height": 96,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B160",
+      "width": 73,
+      "height": 95,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B161",
+      "width": 94,
+      "height": 47,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B162",
+      "width": 89,
+      "height": 46,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B163",
+      "width": 59,
+      "height": 69,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B164",
+      "width": 84,
+      "height": 74,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B165",
+      "width": 70,
+      "height": 32,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B166",
+      "width": 30,
+      "height": 92,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B167",
+      "width": 38,
+      "height": 97,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B168",
+      "width": 73,
+      "height": 68,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B169",
+      "width": 72,
+      "height": 78,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B170",
+      "width": 76,
+      "height": 39,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B171",
+      "width": 86,
+      "height": 58,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B172",
+      "width": 97,
+      "height": 62,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B173",
+      "width": 46,
+      "height": 100,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B174",
+      "width": 60,
+      "height": 88,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B175",
+      "width": 40,
+      "height": 95,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B176",
+      "width": 30,
+      "height": 58,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B177",
+      "width": 51,
+      "height": 62,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B178",
+      "width": 41,
+      "height": 76,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B179",
+      "width": 91,
+      "height": 69,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B180",
+      "width": 35,
+      "height": 68,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B181",
+      "width": 57,
+      "height": 68,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B182",
+      "width": 59,
+      "height": 87,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B183",
+      "width": 87,
+      "height": 41,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B184",
+      "width": 81,
+      "height": 70,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B185",
+      "width": 95,
+      "height": 77,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B186",
+      "width": 48,
+      "height": 40,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B187",
+      "width": 98,
+      "height": 100,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B188",
+      "width": 78,
+      "height": 87,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B189",
+      "width": 40,
+      "height": 48,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B190",
+      "width": 68,
+      "height": 41,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B191",
+      "width": 36,
+      "height": 65,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B192",
+      "width": 66,
+      "height": 74,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B193",
+      "width": 48,
+      "height": 50,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B194",
+      "width": 50,
+      "height": 82,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B195",
+      "width": 61,
+      "height": 45,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B196",
+      "width": 59,
+      "height": 43,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B197",
+      "width": 50,
+      "height": 64,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B198",
+      "width": 44,
+      "height": 97,
+      "rotation_allowed": false
+    },
+    {
+      "id": "B199",
+      "width": 66,
+      "height": 86,
+      "rotation_allowed": true
+    },
+    {
+      "id": "B200",
+      "width": 69,
+      "height": 34,
+      "rotation_allowed": true
     }
   ],
   "sequence_pair": {
-    "A": ["B4", "B1", "B2", "B3"],
-    "B": ["B4", "B2", "B3", "B1"]
+    "A": [
+      "B122", "B148", "B196", "B170", "B105", "B5", "B83", "B147", "B110", "B51",
+      "B191", "B187", "B121", "B142", "B4", "B62", "B20", "B92", "B66", "B63",
+      "B102", "B89", "B24", "B43", "B85", "B141", "B140", "B35", "B16", "B195",
+      "B18", "B78", "B99", "B162", "B137", "B39", "B74", "B36", "B64", "B26",
+      "B143", "B52", "B41", "B146", "B60", "B47", "B56", "B69", "B163", "B7",
+      "B58", "B38", "B2", "B12", "B82", "B145", "B3", "B153", "B176", "B134",
+      "B10", "B159", "B184", "B171", "B61", "B91", "B157", "B167", "B87", "B133",
+      "B104", "B144", "B11", "B115", "B188", "B48", "B109", "B103", "B75", "B127",
+      "B149", "B46", "B117", "B156", "B32", "B8", "B139", "B119", "B130", "B68",
+      "B65", "B154", "B128", "B169", "B14", "B108", "B198", "B161", "B200", "B120",
+      "B190", "B6", "B192", "B180", "B33", "B100", "B98", "B13", "B107", "B84",
+      "B168", "B80", "B132", "B185", "B131", "B31", "B72", "B179", "B181", "B136",
+      "B165", "B158", "B57", "B172", "B177", "B178", "B19", "B73", "B42", "B1",
+      "B90", "B189", "B101", "B22", "B94", "B40", "B29", "B151", "B21", "B70",
+      "B112", "B55", "B182", "B166", "B183", "B93", "B199", "B30", "B186", "B17",
+      "B25", "B125", "B37", "B49", "B53", "B111", "B28", "B193", "B9", "B135",
+      "B123", "B118", "B160", "B88", "B106", "B138", "B197", "B129", "B34", "B194",
+      "B81", "B116", "B155", "B45", "B67", "B95", "B173", "B50", "B126", "B114",
+      "B15", "B164", "B59", "B76", "B71", "B54", "B79", "B150", "B124", "B86",
+      "B27", "B174", "B96", "B44", "B152", "B23", "B97", "B113", "B175", "B77"
+    ],
+    "B": [
+      "B40", "B188", "B4", "B24", "B23", "B193", "B198", "B103", "B115", "B16",
+      "B85", "B64", "B133", "B107", "B106", "B131", "B153", "B6", "B105", "B97",
+      "B136", "B196", "B181", "B157", "B159", "B141", "B152", "B1", "B175", "B83",
+      "B179", "B123", "B61", "B65", "B51", "B190", "B53", "B75", "B116", "B185",
+      "B22", "B93", "B57", "B76", "B60", "B121", "B109", "B68", "B87", "B45",
+      "B11", "B20", "B156", "B84", "B129", "B149", "B189", "B119", "B180", "B25",
+      "B124", "B150", "B127", "B72", "B172", "B42", "B166", "B142", "B54", "B47",
+      "B74", "B187", "B86", "B31", "B46", "B143", "B167", "B90", "B165", "B108",
+      "B168", "B192", "B67", "B66", "B173", "B125", "B9", "B36", "B171", "B63",
+      "B174", "B137", "B104", "B59", "B197", "B183", "B91", "B88", "B144", "B71",
+      "B130", "B30", "B163", "B77", "B19", "B49", "B164", "B118", "B27", "B18",
+      "B186", "B199", "B155", "B200", "B7", "B82", "B80", "B55", "B14", "B140",
+      "B43", "B29", "B120", "B95", "B79", "B52", "B69", "B169", "B102", "B2",
+      "B122", "B154", "B132", "B170", "B145", "B110", "B62", "B126", "B50", "B58",
+      "B178", "B41", "B8", "B194", "B56", "B134", "B177", "B15", "B138", "B111",
+      "B99", "B96", "B28", "B38", "B92", "B98", "B37", "B26", "B33", "B89",
+      "B117", "B139", "B148", "B135", "B70", "B112", "B39", "B3", "B5", "B191",
+      "B128", "B48", "B151", "B160", "B44", "B12", "B78", "B94", "B182", "B195",
+      "B161", "B114", "B34", "B147", "B100", "B146", "B158", "B32", "B176", "B113",
+      "B21", "B101", "B10", "B35", "B17", "B81", "B162", "B13", "B73", "B184"
+    ]
   },
   "nets": [
     {
       "net_id": "N1",
-      "block_ids": ["B1", "B2"]
+      "block_ids": ["B9", "B21", "B99"]
+    },
+    {
+      "net_id": "N2",
+      "block_ids": ["B8", "B45", "B153", "B67"]
+    },
+    {
+      "net_id": "N3",
+      "block_ids": ["B52", "B14", "B194"]
+    },
+    {
+      "net_id": "N4",
+      "block_ids": ["B139", "B126", "B8"]
+    },
+    {
+      "net_id": "N5",
+      "block_ids": ["B134", "B200", "B75", "B17"]
+    },
+    {
+      "net_id": "N6",
+      "block_ids": ["B105", "B195", "B173", "B73"]
+    },
+    {
+      "net_id": "N7",
+      "block_ids": ["B3", "B10", "B8"]
+    },
+    {
+      "net_id": "N8",
+      "block_ids": ["B109", "B57", "B83"]
+    },
+    {
+      "net_id": "N9",
+      "block_ids": ["B55", "B127", "B9", "B179"]
+    },
+    {
+      "net_id": "N10",
+      "block_ids": ["B51", "B52"]
+    },
+    {
+      "net_id": "N11",
+      "block_ids": ["B40", "B49", "B79", "B102"]
+    },
+    {
+      "net_id": "N12",
+      "block_ids": ["B26", "B68", "B190", "B139"]
+    },
+    {
+      "net_id": "N13",
+      "block_ids": ["B77", "B156", "B111", "B45"]
+    },
+    {
+      "net_id": "N14",
+      "block_ids": ["B120", "B188", "B24", "B89"]
+    },
+    {
+      "net_id": "N15",
+      "block_ids": ["B39", "B161", "B40", "B87"]
+    },
+    {
+      "net_id": "N16",
+      "block_ids": ["B67", "B23"]
+    },
+    {
+      "net_id": "N17",
+      "block_ids": ["B112", "B32", "B185", "B137"]
+    },
+    {
+      "net_id": "N18",
+      "block_ids": ["B85", "B140"]
+    },
+    {
+      "net_id": "N19",
+      "block_ids": ["B71", "B159", "B181"]
+    },
+    {
+      "net_id": "N20",
+      "block_ids": ["B46", "B98", "B109"]
+    },
+    {
+      "net_id": "N21",
+      "block_ids": ["B190", "B1", "B162", "B158"]
+    },
+    {
+      "net_id": "N22",
+      "block_ids": ["B5", "B112", "B45", "B39"]
+    },
+    {
+      "net_id": "N23",
+      "block_ids": ["B148", "B200", "B172", "B176"]
+    },
+    {
+      "net_id": "N24",
+      "block_ids": ["B90", "B46", "B48", "B19"]
+    },
+    {
+      "net_id": "N25",
+      "block_ids": ["B24", "B86", "B131"]
+    },
+    {
+      "net_id": "N26",
+      "block_ids": ["B171", "B22", "B137", "B190"]
+    },
+    {
+      "net_id": "N27",
+      "block_ids": ["B46", "B96", "B186"]
+    },
+    {
+      "net_id": "N28",
+      "block_ids": ["B164", "B87", "B171", "B82"]
+    },
+    {
+      "net_id": "N29",
+      "block_ids": ["B196", "B83", "B172", "B61"]
+    },
+    {
+      "net_id": "N30",
+      "block_ids": ["B170", "B62", "B91", "B188"]
+    },
+    {
+      "net_id": "N31",
+      "block_ids": ["B147", "B148", "B171", "B143"]
+    },
+    {
+      "net_id": "N32",
+      "block_ids": ["B67", "B132", "B97", "B92"]
+    },
+    {
+      "net_id": "N33",
+      "block_ids": ["B51", "B184", "B43", "B11"]
+    },
+    {
+      "net_id": "N34",
+      "block_ids": ["B106", "B100"]
+    },
+    {
+      "net_id": "N35",
+      "block_ids": ["B109", "B72", "B50"]
+    },
+    {
+      "net_id": "N36",
+      "block_ids": ["B154", "B30", "B101", "B185"]
+    },
+    {
+      "net_id": "N37",
+      "block_ids": ["B174", "B145", "B66"]
+    },
+    {
+      "net_id": "N38",
+      "block_ids": ["B67", "B76"]
+    },
+    {
+      "net_id": "N39",
+      "block_ids": ["B110", "B109", "B5", "B123"]
+    },
+    {
+      "net_id": "N40",
+      "block_ids": ["B124", "B93", "B132"]
     }
   ],
   "decoder_params": {
     "use_b_tree": false,
-    "use_tracing": true,
+    "use_tracing": false
     "allow_rotation_during_decode": true,
-    "placement_strategy": "bottom_left"
+    "placement_strategy": "min_hpwl"
   }
 }

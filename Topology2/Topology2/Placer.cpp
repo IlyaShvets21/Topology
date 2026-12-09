@@ -147,9 +147,8 @@ bool applyRow(PlacementResult& result, int lineHeight,
 					moved = false;
 					for (auto it = occ.begin(); it != occ.end(); ++it) {
 						int ox1 = it->first, ox2 = it->second;
-						// Если блок пересекается по X с уже занятым интервалом
 						if (curX < ox2 && ox1 < curX + w) {
-							curX = ox2 + channelSize; // <--- ДОБАВЛЕН ОТСТУП
+							curX = ox2 + channelSize;
 							moved = true;
 							break;
 						}
@@ -158,7 +157,6 @@ bool applyRow(PlacementResult& result, int lineHeight,
 				x = curX;
 			}
 
-			// Если блок не влезает по ширине в кристалл
 			if (x + w > chipWidth) {
 				outX = 0;
 				outY = (row + rowsNeeded) * step;
@@ -168,7 +166,6 @@ bool applyRow(PlacementResult& result, int lineHeight,
 			outX = x;
 			outY = row * step;
 
-			// Занимаем интервал с учётом отступа
 			for (int r = row; r < row + rowsNeeded; ++r) {
 				rowOccupancy[r][x] = x + w;
 			}
@@ -220,22 +217,18 @@ void spreadBlocksByChannel(PlacementResult& result, int channelSize, int lineHei
 
 	const int n = result.blocks.size();
 
-	// Группируем блоки по строкам (y)
 	std::map<int, QVector<int>> rows;
 	for (int i = 0; i < n; ++i) {
 		rows[result.blocks[i].y].push_back(i);
 	}
 
-	// Для каждой строки: сортируем по x и раздвигаем
 	for (auto it = rows.begin(); it != rows.end(); ++it) {
 		QVector<int>& indices = it->second;
 
-		// Сортируем по исходному x
 		std::sort(indices.begin(), indices.end(), [&](int a, int b) {
 			return result.blocks[a].x < result.blocks[b].x;
 			});
 
-		// Раздвигаем: сдвигаем вправо, если зазор < channelSize
 		for (int k = 1; k < indices.size(); ++k) {
 			int prevIdx = indices[k - 1];
 			int curIdx = indices[k];
@@ -247,13 +240,11 @@ void spreadBlocksByChannel(PlacementResult& result, int channelSize, int lineHei
 			int gap = cur.x - prevRight;
 
 			if (gap < channelSize) {
-				// Сдвигаем текущий блок вправо, чтобы зазор стал channelSize
 				cur.x = prevRight + channelSize;
 			}
 		}
 	}
 
-	// Пересчёт габаритов
 	int minX = INT_MAX, minY = INT_MAX;
 	int maxX = INT_MIN, maxY = INT_MIN;
 	for (const auto& p : result.blocks) {
